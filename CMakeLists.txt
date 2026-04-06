@@ -11,4 +11,14 @@ add_executable(IY453_Coursework main.cpp
         item.cpp
         item.h
         fightHandler.cpp
-        fightHandler.h)
+        fightHandler.h
+        equippable.cpp
+        equippable.h
+        inventory.cpp
+        inventory.h
+        combatItem.cpp
+        combatItem.h
+        story.cpp
+        story.h
+        story.cpp
+)

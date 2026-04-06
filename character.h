@@ -16,7 +16,7 @@ class character {
     bool isAlive;
 public:
     character();
-    void scene1(string meme);
+    character(string name, int hp, int spd, int atk, bool isAlive);
     string getName();
     int getHp();
     int getSpd();

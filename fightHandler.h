@@ -4,16 +4,17 @@
 
 #ifndef IY453_COURSEWORK_FIGHTHANDLER_H
 #define IY453_COURSEWORK_FIGHTHANDLER_H
-#include "character.h"
+#include "player.h"
 
 class fightHandler {
     public:
     fightHandler();
-    static void stats(character& player, character& enemy);
-    static void heal(character& healer);
+    static void stats(player& player, character& enemy);
+    static void heal(player& healer);
     static void fight(character& attacker, character& defender);
-    static void playerTurn(character& player, character& enemy);
-    static void combat(character& player, character& enemy);
+    static bool useItem(player& player, character& enemy);
+    static void playerTurn(player& player, character& enemy);
+    static void combat(player& player, character& enemy);
 };
 
 

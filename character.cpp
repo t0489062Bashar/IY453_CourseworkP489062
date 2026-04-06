@@ -12,6 +12,14 @@ character::character() {
     isAlive=true;
 }
 
+character::character(string name, int hp, int spd, int atk, bool isAlive) {
+    this->name=name;
+    this->hp=hp;
+    this->spd=spd;
+    this->atk=atk;
+    this->isAlive=isAlive;
+}
+
 string character::getName() {
     return name;
 }
@@ -41,8 +49,4 @@ void character::setAtk(int atk) {
 }
 void character::setIsAlive(bool isAlive) {
     this->isAlive=isAlive;
-}
-
-void character::scene1(string meme) {
-    cout<<"hello";
 }

@@ -4,15 +4,29 @@
 
 #ifndef IY453_COURSEWORK_PLAYER_H
 #define IY453_COURSEWORK_PLAYER_H
-#include <memory>
-#include <vector>
 #include "character.h"
-#include "item.h"
+#include "inventory.h"
 
 
-class player : character {
-    vector <unique_ptr<item>> items;
+class player : public character {
+    int baseHp;
+    int score;
+    equippable weapon;
+    equippable garment;
+    inventory inv;
     public:
+    player();
+    player(string name, int hp, int spd, int atk, bool isAlive,int baseHp,int score);
+    void setBaseHp(int baseHealth);
+    void setWeapon(equippable& weapon);
+    void setGarment(equippable& garment);
+    int getBaseHp();
+    equippable& getWeapon();
+    equippable& getGarment();
+    inventory& getInv();
+    void equip(equippable& item);
+    void unequip(equippable& item);
+
 };
 
 
