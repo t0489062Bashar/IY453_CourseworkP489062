@@ -19,7 +19,7 @@ referenced appropriately.*
 
 ### Introduction
 
-I will be creating a text based adventure game that satisfies the requirements outlined by ATI.
+The purpose of this report is to chronicle the creation of a text-based choose-your-own-adventure role-playing game. This is to aid in the development of the game, ensuring that it does not grow too large in scope, and to enable reflection that shall allow for improvements during the later stages of development. The report shall keep track of any and all third-party code used, as well as all instrumental technical elements. Test tables and annotation screenshots shall be included in the report in order to demonstrate the program’s efficacy. The report shall start with the specifications used to inform the design and ultimately the goals that need to be met by the program. This will be followed by an input-process-output table highlighting the various inputs and processes expected to be carried out by the program. Finally, the analysis and design portion of the report shall be concluded with the flowcharts designed and used to develop the program and its various components. Afterwards, the actual program code shall be listed, followed by references to any outside sources that helped in its creation. Then, the report shall cover the testing phase of development, consisting of a detailed, thorough test table with various test cases for each user input and their outcomes. The report shall then conclude with a holistic evaluation of the program, including its strengths, shortcomings, and how it can be improved in the future.
 
 ------------------------------------------------------------------------------
 
@@ -28,6 +28,109 @@ I will be creating a text based adventure game that satisfies the requirements o
 ---
 
 Is to function as a text based choose-your-own adeventure game that allows the player to make **binary** choices that affect the course of the story, as well as their character's progression.  The game shall have a save and load function, allowing the player to save their progress and continue the game at a later date. The game shall feature a cohesive story and world for the player to interact with using **text**.
+
+---
+
+### Program Specififcation
+
+---
+
+**1.**     **Player Interaction and Choices**
+
+Present the player with **binary choices** (two options) in each scenario. Some choices branch into a "Game Over" state (death, mission failure, etc) requiring a restart to the beginning of the dungeon, while others allow progress or eventual victory. Provide clear feedback on the consequences of each choice, such as items gained, health lost , stat changes etc.
+
+**2.**     **Story and Engagement**
+
+Create a cohesive, engaging story with logical connections between scenarios. The player shall be presented with a short introduction informing them that their objective is to ascend the floors of an infernal dungeon that they find themselves trapped in, and eventually escape. Personalize the experience by capturing the player’s name at the start of a new game and integrating it into dialogues and messages.
+
+**3.**     **Inventory and Items**
+
+- Implement an inventory system where
+   players can collect, view, and manage items.
+
+- Allow players to collect **varied items** such
+   as:
+
+- **Weapons**: Increase attack power for combat
+   scenarios.
+
+- **Garments**: Improve defense, speed or provide special
+   abilities.
+
+- **Potions**: Restore health or provide temporary
+   effects.
+
+- Ensure items have a **meaningful impact**,
+   influencing gameplay by:
+
+- Modifying health, attack, or speed
+   attributes.
+
+- Unlocking new paths or choices in the
+   story.
+
+- Clarify whether items are reusable or single use only.
+
+**4.**     **Gameplay Scenarios**
+
+- Include the following types of
+   scenarios for variety:
+1. **Puzzle-based
+   scenarios**:
+
+The player shall find themselves lost in perilous trap chambers where they must use their logic and quick thinking to advance, lest they perish there. Trap rooms may require math, analysis, or paying attention to the themes of the story to advance.
+
+    2.**Combat-based
+    scenarios**:
+
+- Enable battles influenced by the
+   player’s inventory and stats (attack power, health and speed).
+
+    3.**Item
+    collection scenarios**:
+
+Allow players to gather critical items for progression or bonuses, such as keys, maps that help the player make the correct choices, and diary entries for world building. Item collection events shall fit in seamlessly with the story.
+
+**5.**     **Save and Resume Functionality**
+
+- Allow players to **save their progress** and **resume the game** at their convenience.
+
+- Use either **text files** or **binary files** to
+   store game state, including:
+
+- Player name, current scene,
+   inventory, stats (health, attack power and speed) and score.
+
+- Provide an intuitive interface to load
+   saved games.
+
+**6.**     **Score System**
+
+- Implement a score system to reward
+   players for:
+
+- Defeating enemies in combat
+   scenarios.
+
+- Solving puzzles and completing
+   challenges.
+
+- Display the current score at key
+   points (e.g., after a scenario or at game completion).
+
+- Include a final score screen at the
+   end of the game.
+
+**7.**     **Error Handling**
+
+- Ensure robust error handling to
+   prevent the game from crashing or entering an error state:
+
+- Validate all user inputs (e.g., for
+   choices, saving/loading files).
+
+- Provide meaningful error messages and
+   prompts for retries.
 
 ---
 
@@ -52,8 +155,4 @@ Is to function as a text based choose-your-own adeventure game that allows the p
 
 ---
 
-
-
-![Flow1.svg](C:\NTIC\OverWorld\Flow1.svg)
-
-
+![](C:\NTIC\453%20coursework\Flow1.jpg)![](C:\NTIC\453%20coursework\Flow2.jpg)![](C:\NTIC\453%20coursework\Flow3.jpg)![](C:\NTIC\453%20coursework\Flow4.jpg)![](C:\NTIC\453%20coursework\Flow5.jpg)![](C:\NTIC\453%20coursework\Flow6.jpg)
